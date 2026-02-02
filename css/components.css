@@ -1,0 +1,16 @@
+.page {
+    display: grid;
+    grid-template-rows: repeat(10,1fr);
+}
+
+.head-page {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.cards {
+    grid-row: 2 / -1;
+    display: grid;
+    background-color: #229932;
+}

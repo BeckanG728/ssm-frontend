@@ -1,0 +1,22 @@
+
+.layout {
+    grid-row: 2 / -1;
+    grid-column: 1 / -1;
+
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    grid-template-rows: repeat(10,1fr);
+    gap: 8px;
+}
+
+.sidebar {
+    background-color: #0e5fc3;
+    grid-column: span 1;
+    grid-row: 1 / -1;
+}
+
+.content {
+    background-color: #b7b6b6;
+    grid-column: 2 / -1;
+    grid-row: 1 / -1;
+}
